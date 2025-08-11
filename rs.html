@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .topskills{
+            background-color: beige;
+        }
+        form
+        {
+            background-color: beige;
+        }
+        .web{
+          color: red;
+          left: 10px;
+          right:10px;
+        }
+        header{
+          text-align: center;
+          background-color: aqua;
+          size: 100px;
+        }
+        .fun{
+          background-color: rgb(228, 228, 122);
+        }
+      p{ 
+        background-color:white;
+      }
+      .profile{
+        background-color:white;
+      }
+      button {
+        
+        background-color: rgb(230, 28, 14);
+      }
+        
+    </style>
+</head>
+<body>
+    <header>
+    <h1>Welcome to<span class="web"> my website</span> </h1>
+    <h1> Advanced HTML,CSS and JS</h1>
+    </header>
+    <p class ="change-color" onclick="changeColor()">Click me to change my color! this is <b> more changelling</b> Html page for students 
+    famous quotes :"Learing never exhausts the mind."
+code example:
+<code>console.log("hello world")</code></p>
+<div class ="profile">
+<h1>"The best way to predict the future is to create it "-Abraham Lincon
+</h1>
+
+<img src="data:image/png;base64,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" alt="dummy image">
+
+<div id="table-container"></div>
+<script>
+
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then(res => res.json())
+  .then(users => {
+    let html = "<table border='1'><tr><th>ID</th><th>Name</th><th>Username</th><th>Email</th></tr>";
+    users.forEach(u => {
+      html += `<tr>
+                 <td>${u.id}</td>
+                 <td>${u.name}</td>
+                 <td>${u.username}</td>
+                 <td>${u.email}</td>
+               </tr>`;
+    });
+    html += "</table>";
+    document.getElementById("table-container").innerHTML = html;
+  });
+  
+</script>
+</div>
+<div class="topskills">
+    <h1>Top skills</h1>
+    <h1>html</h1>
+    <h1>c++</h1>
+    <h1>css</h1>
+    <h1>java script</h1>
+<h2 id="displayText"></h2>
+
+<input type="text" id="userInput" placeholder="Type something">
+<button onclick="showText()">Submit</button>
+</div>
+
+
+
+
+<form id="contactForm">
+  <h3>Contact form</h3>
+  Name: <br>
+  <input type="text" id="name"><br><br>
+  Email: <br>
+  <input type="text" id="email"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  alert("Name: " + name + "\nEmail: " + email);
+});
+</script>
+
+<div class ="fun">
+  <h1>FUN ZONE</h1>
+
+
+
+<script>
+function showText() {
+    let text = document.getElementById("userInput").value;
+    document.getElementById("displayText").innerText = text;
+}
+</script>
+<button onclick="changeColor()">fun mode</button>
+
+<script>
+function changeColor() {
+  document.body.style.backgroundColor = "blue";
+
+}
+</script>
+</div>
+
+
+</body>
+</html>
